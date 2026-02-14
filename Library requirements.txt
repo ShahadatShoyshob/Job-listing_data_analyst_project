@@ -1,0 +1,5 @@
+1. NumPy
+2. Pandas
+3. Matplotlib
+4. Beautifulsoup
+5. Wordcloud
